@@ -3,7 +3,8 @@
 #include<bits/stdc++.h>
 using namespace std;
 #define ll long long
-
+//link: https://csp.vnoi.info/problem/haybales
+//full ac
 int main()
 {
     ios::sync_with_stdio(false);
