@@ -12,7 +12,7 @@ Mỗi lần gặp 1 nhánh, c++ sẽ đi trải dài xuống nhánh đó và k�
 chính bởi mỗi lần đi hết cây nên s chỉ dùng cho lúc đó
 -> Ko đè biến của nhau giữa các workflow
 */
-//FULL AC
+//FULL AC   
 void generate(int pos) {
     if (pos == n) {
         cout << s << '\n';
