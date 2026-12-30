@@ -19,10 +19,8 @@ void gen(ll pos, ll dc){
     ll i;
     string s1;
     for(i=pos;i<n;i++){
-        b=a;
         a[dc]=i+1;
         gen(i+1,dc+1);
-        a=b;
     }
 }
 int main()
